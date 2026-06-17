@@ -1,0 +1,8 @@
+def nsqrt(n):
+    c=0
+    for i in range(1,n):
+        if(i*i<=n):
+            c=i
+        else:
+            break
+    print(c)
